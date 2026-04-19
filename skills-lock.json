@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "skills": {
+    "animate": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "computedHash": "354414a934957f9d54a71468abe81888304d35b47a4fe8e27fff08f60b457d53"
+    },
+    "delight": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "computedHash": "1f6f4adee0b964e8344c0baef46b4e303ab3ba20932907bcbb1444ba7b3273b2"
+    },
+    "goldrush-cli": {
+      "source": "covalenthq/goldrush-agent-skills",
+      "sourceType": "github",
+      "computedHash": "9d7fd81215dfd1ab54fb5142d91629d361f8b36ff9c16aef6a14990e53b05f6a"
+    },
+    "goldrush-foundational-api": {
+      "source": "covalenthq/goldrush-agent-skills",
+      "sourceType": "github",
+      "computedHash": "5e985921e001cb346501001ef39bd278d3ad26449e2ec821e399a3e06597eb9c"
+    },
+    "goldrush-streaming-api": {
+      "source": "covalenthq/goldrush-agent-skills",
+      "sourceType": "github",
+      "computedHash": "e807f9e0f7aa9e774b74a398c2c656100164f7a5423212d08426cb663ae0a463"
+    },
+    "goldrush-x402": {
+      "source": "covalenthq/goldrush-agent-skills",
+      "sourceType": "github",
+      "computedHash": "0d2ff3d9e37bf993184be75d65b6fa6ed921e7b0e73e00357cc013c13e9895ad"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "computedHash": "a26b3dd377c4572b1c34c68f82ab9a1cb806f21c7157060327fe60e9b6d2e277"
+    },
+    "overdrive": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "computedHash": "30e2909c14b9e860b580e63f9bbe10cc1dee8de0be9b03013218c3ef8d9ede78"
+    }
+  }
+}
